@@ -12,7 +12,11 @@ body {
 nav, h1, ul, li {
     display: inline-block;
 }
-
+nav ul li a:hover,
+nav ul li a:active{
+    color: orange;
+    background-color: transparent;
+}
 ul {
     margin-left: 700px;
     background-color: transparent;
@@ -30,19 +34,12 @@ a {
     background-color: white;
     color: blue;
 }
-
 .body {
     background-image: url("../images/myst-yellow-lakes-resorts-spa-yercaud.jpg");
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover; 
 }
-
-nav h1 {
-    font-family: Georgia, serif;
-    font-size: 50px;
-}
-
 nav ul li {
    background-color: transparent;
 }
@@ -125,8 +122,6 @@ nav ul li a {
 }
 
 nav ul li a:hover,
-nav ul li a:active,
-nav ul li a:focus,
 nav ul li a.active {
     color: orange;
     background-color: transparent;

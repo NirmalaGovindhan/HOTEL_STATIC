@@ -84,8 +84,6 @@ nav ul li a.active {
     color: brown;
     align-items: center;
 }
-
-.resort-details button,
 .resort details button,
 .resort-card button {
     background-color: orange;
@@ -105,8 +103,7 @@ nav ul li a.active {
     transform: translateY(-2px);
     box-shadow: 0 6px 12px gray;
 }
-.resort-details button:active,
-.resort-details button:focus,
+
 .resort-card button:active,
 .resort-card button:focus {
     background-color: green;
@@ -129,8 +126,8 @@ nav ul li a.active {
     text-align: center;
     margin: 25px auto;
 }
+
 .explore-box button,
-.explore-box botton,
 .botton {
     background-color: orange;
     color: white;
@@ -142,12 +139,11 @@ nav ul li a.active {
     cursor: pointer;
     text-decoration: none;
     display: inline-block;
-    transition: background-color 0.3s ease, transform 0.2s ease;
     box-shadow: 0 4px 10px gray;
 }
-.explore-box button:hover,
-.explore-box botton:hover,
-.botton:hover {
+
+.explore-box button:hover
+ {
     background-color: darkorange;
     transform: translateY(-2px);
 }

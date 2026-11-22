@@ -1,0 +1,410 @@
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: aliceblue;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    /* Top Navigation bar */
+    nav {
+      background-color: #1e3c72;
+      padding: 15px 30px;
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: center;
+      box-shadow: 0 4px 12px gray;
+      position: relative;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    nav ul {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 25px;
+      list-style: none;
+      margin: 0 0 0 auto;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: white;
+      background-color: transparent;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: color 0.2s ease;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #e5a34b;
+      background-color: transparent;
+    }
+
+    .nav-logo {
+      position: absolute;
+      left: 30px;
+      top: 10px;
+      width: 100px;
+      height: 60px;
+      object-fit: contain;
+    }
+
+    /* Main Banner */
+    .about-banner {
+      background: linear-gradient(100deg, rgb(0, 23, 128), rgb(81, 81, 214));
+      color: white;
+      text-align: center;
+      padding: 60px 20px 50px 20px;
+    }
+   .about-banner h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #ffffff ;
+      text-align: center ;
+      letter-spacing: 0.5px;
+    }
+    .about-banner p {
+      font-size: 18px;
+      max-width: 750px;
+      margin: 0 auto 20px auto;
+      color: #e3ebf6;
+      font-weight: 300;
+    }
+
+    .about-badges {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .badge-item {
+      background: transparent;
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid white;
+    }
+
+    /* Resorts Container */
+    .resorts-section {
+      max-width: 1050px;
+      margin: 45px auto 60px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      color: #1a2a44;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      font-size: 16px;
+      color: #66788a;
+    }
+
+    /* Pure Resort Detail Cards - NO IMAGES */
+    .resort-detail-card {
+      background-color: lightgray;
+      border-radius: 18px;
+      padding: 35px 40px;
+      margin-bottom: 30px;
+      box-shadow: 0 6px 24px gray;
+      border: 1px solid gray;
+      border-left: 6px solid #e5a34b;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .resort-detail-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px gray;
+      border-left-color: #1e3c72;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+
+    .tagline {
+      display: inline-block;
+      color: #b56c00;
+      font-size: 13px;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      margin-bottom: 5px;
+    }
+
+    .resort-detail-card h3 {
+      font-size: 26px;
+      color: #1a2a44;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .rating-badge {
+      background: white;
+      color: #d68910;
+      border: 1px solid gray;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .desc {
+      font-size: 15.5px;
+      color: #2c3e50;
+      line-height: 1.7;
+      margin: 15px 0 20px 0;
+    }
+
+    .highlight-grid {
+      background: linear-gradient(100deg, rgb(82, 103, 197), rgb(214, 152, 81));
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px 18px;
+      margin-bottom: 25px;
+      padding: 16px 20px;
+      border-radius: 12px;
+    }
+
+    .highlight-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #2d3748;
+      font-weight: 500;
+    }
+    .highlight-item i {
+      color: #27ae60;
+      font-size: 15px;
+    }
+    .card-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid gray;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .price-box span {
+      font-size: 13px;
+      color: #718096;
+      text-transform: uppercase;
+      display: block;
+    }
+    .price-box strong {
+      font-size: 22px;
+      color: #d9534f;
+      font-weight: 700;
+    }
+    .btn-view {
+      background-color: #1e3c72;
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-view:hover {
+      background-color: #e5a34b;
+      transform: translateY(-2px);
+    }
+    /* Contact Banner */
+    .contact-banner {
+      background: linear-gradient(35deg,rgb(0, 124, 128),white);
+      color: white;
+      border-radius: 18px;
+      padding: 45px 40px;
+      margin: 50px auto 40px auto;
+      max-width: 1050px;
+      box-shadow: 0 15px 35px gray;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    .contact-info h2 {
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .contact-info p {
+      font-size: 16px;
+      color: #dbe4ef;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .contact-actions {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .btn-phone {
+      background-color: #27ae60;
+      color: white;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+    .btn-phone:hover {
+      background-color: #219150;
+      transform: translateY(-2px);
+    }
+    .btn-whatsapp {
+      background-color: #25d366;
+      color: white;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+   .btn-whatsapp:hover {
+      background-color: #1ebd5a;
+      transform: translateY(-2px);
+    }
+    /* Footer */
+    .main-footer {
+      background-color: #111a28;
+      color: #b0bac9;
+      padding: 45px 20px 25px 20px;
+      text-align: center;
+    }
+    .footer-brand {
+      font-size: 26px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .footer-address {
+      font-size: 15px;
+      color: #9aa8bd;
+      margin-bottom: 15px;
+    }
+
+    .footer-phone {
+      font-size: 17px;
+      color: #e5a34b;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .footer-phone a {
+      color: #e5a34b;
+      text-decoration: none;
+    }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 25px;
+    }
+
+    .footer-social a,
+    .footer-social .social-no-click {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: gray;
+      color: #ffffff;
+      font-size: 18px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .footer-social a:hover,
+    .footer-social .social-no-click:hover {
+      background-color: #e5a34b;
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid gray;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #718096;
+    }
+
+    @media (max-width: 768px) {
+      .resort-detail-card {
+        padding: 25px 20px;
+      }
+
+      .contact-banner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .contact-info p {
+        justify-content: center;
+      }
+
+      .contact-actions {
+        justify-content: center;
+      }
+    }
