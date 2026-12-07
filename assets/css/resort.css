@@ -36,7 +36,16 @@ nav ul li a {
 }
 
 body.body nav ul li a {
-    color: white;
+    color: #fdf8ef;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+body.body nav ul li a:hover,
+body.body nav ul li a.active {
+    color: #f3d18a;
+    background-color: transparent;
 }
 
 nav ul li a:hover,
@@ -156,4 +165,37 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-left: 0;
+    }
+    .logo2 img {
+        position: static;
+        margin: 10px auto 0;
+    }
+    .resort-card {
+        flex-direction: column;
+        height: auto;
+        margin: 25px auto;
+        border-radius: 18px;
+    }
+    .resort-card > img {
+        width: 100%;
+        height: 240px;
+    }
+    .resort-details {
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+    }
+    .peace p {
+        font-size: 20px;
+        padding: 0 15px;
+    }
 }

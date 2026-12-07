@@ -296,3 +296,54 @@ background: linear-gradient(100deg, rgb(163, 239, 203), rgb(186, 186, 196));
       font-size: 13px;
       color: #718096;
     }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px;
+        gap: 12px;
+      }
+
+      .nav-logo {
+        position: static;
+        width: 90px;
+        height: 55px;
+      }
+
+      nav ul {
+        margin: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      nav ul li a {
+        font-size: 14px;
+        padding: 6px 10px;
+      }
+
+      .reviews-banner {
+        padding: 35px 15px;
+      }
+
+      .reviews-banner h1 {
+        font-size: 28px;
+      }
+
+      .reviews-banner p {
+        font-size: 15px;
+      }
+
+      .reviews-grid {
+        gap: 20px;
+      }
+
+      .review-box {
+        width: 100%;
+      }
+
+      .feedback-box {
+        padding: 25px 18px;
+      }
+    }
